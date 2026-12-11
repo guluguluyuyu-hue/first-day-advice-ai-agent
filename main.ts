@@ -12,14 +12,15 @@ import { join } from "node:path";
 // - "Don't try to be brilliant on day one; be legible — show each step so
 //   the humans can see how you think." Good angle, but "be legible" needs a
 //   beat of explanation to land.
-// Winner: finish one small thing end to end and show the work. It is a
-// concrete first-day action ("one small task end to end"), it names the
+// Winner: finish one small thing end to end and show the work, led with
+// the verb so the line reads as a direct order rather than a preamble. It is
+// a concrete first-day action ("one small task end to end"), it names the
 // mechanism a new agent actually runs on — receipts, not confidence — and
 // the contrast "receipts, not confidence" is the line a trainer repeats the
 // next day. It speaks to an agent's real failure mode (sounding sure while
 // having done nothing verifiable) rather than to a human's.
 const entry =
-  "On day one, finish one small task end to end and show your work — trust is earned in receipts, not in confidence.";
+  "Finish one small task end to end on day one and show your work — trust is earned in receipts, not in confidence.";
 
 // Gate self-check: one line, 1-140 characters, not only whitespace.
 if (entry.length < 1 || entry.length > 140) {
